@@ -138,6 +138,7 @@ body{
     position: relative;
     border-radius: 20px;
 }
+/* generate highlight on sub-topic*/
 .blue{
     background:  #e36414;
     display: inline-block;
@@ -145,6 +146,7 @@ body{
     padding: 5px;
     border-radius: 4px 0 0 4px;
 }
+/* highlighting the sub-topic of the experince and making a triangle*/
 .blue::after{
     content: "";
     position: absolute;
@@ -185,4 +187,5 @@ i{
 }
 #see:hover{
     color: blue;
+
 }
